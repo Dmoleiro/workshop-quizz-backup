@@ -1,17 +1,94 @@
 :root {
-  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
-  line-height: 1.5;
-  color: #111827;
-  background: #ffffff;
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
+  /* —— Clínica Daniela Santos (danielasantos.work) —— */
+  --color-heart: #c94a4a;
+  --color-primary-hover: #b33e3e;
+  --color-brain: #f5e6d0;
+  --color-ink: #1a1a1a;
+  --color-ink-muted: #4a4a4a;
+  --color-ink-soft: #6b6b6b;
+  --color-bg: #fdfbf8;
+  --color-bg-warm: #faf3eb;
+  --color-bg-card: #ffffff;
+  --color-border: #e8ddd2;
+  --color-border-soft: #f0e8df;
+  --color-primary: var(--color-heart);
+  --color-accent: #2d6a4f;
+  --color-accent-soft: #e8f3ed;
+
+  /* —— Estados do jogo —— */
+  --color-correct: var(--color-accent);
+  --color-correct-soft: var(--color-accent-soft);
+  --color-incorrect: #c94a4a;
+  --color-incorrect-soft: #fdecec;
+  --color-reward: #d4a017;
+
+  --font-body: 'Nunito', system-ui, -apple-system, sans-serif;
+  --font-display: 'Caveat', cursive;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.25rem;
+  --radius-xl: 1.75rem;
+  --radius-pill: 9999px;
+
+  --shadow-sm: 0 1px 3px rgb(26 26 26 / 0.06);
+  --shadow-md: 0 4px 16px rgb(26 26 26 / 0.08);
+  --shadow-lg: 0 8px 32px rgb(26 26 26 / 0.1);
+  --shadow-glow-heart: 0 8px 28px rgb(201 74 74 / 0.25);
+
+  --max-width: 42rem;
+  --header-height: 4.5rem;
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.28s ease;
+  --transition-spring: 0.45s cubic-bezier(0.34, 1.4, 0.64, 1);
 }
 
 * {
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   margin: 0;
+  min-height: 100svh;
+  font-family: var(--font-body);
+  line-height: 1.5;
+  color: var(--color-ink);
+  background: var(--color-bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+button:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
